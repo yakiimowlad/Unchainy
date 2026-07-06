@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
+<title>UnChainy — трекер снижения алкоголя и никотина</title>
+<meta name="description" content="UnChainy — личный курс на меньше: алкоголь, кальян, вейп. Пережидай волны тяги, следи за сцепкой привычек и вехами восстановления. Один срыв не обнуляет прогресс.">
+<meta name="keywords" content="трекер привычек, меньше пить, бросить курить, вейп, кальян, алкоголь, никотин, тяга, срыв, здоровье, UnChainy">
+<meta name="application-name" content="UnChainy">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="UnChainy">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="UnChainy — курс на меньше">
+<meta property="og:description" content="Трекер снижения алкоголя и никотина: волны тяги, сцепка привычек, восстановление по часам. Срыв — точка на графике, а не обнуление.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UnChainy">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%230a84ff%22 d=%22M12 20.5C9 17.5 3 13 3 8.5 3 5.5 5.5 3.3 8.3 3.3 10 3.3 11.3 4.2 12 5.5 12.7 4.2 14 3.3 15.7 3.3 18.5 3.3 21 5.5 21 8.5 21 13 15 17.5 12 20.5Z%22/%3E%3Cpath fill=%22%2340c8e0%22 d=%22M17.6 15.9Q18.1 17.9 20.1 18.4Q18.1 18.9 17.6 20.9Q17.1 18.9 15.1 18.4Q17.1 17.9 17.6 15.9Z%22/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+:root{
+  --bg:#f5f5f7; --surface:rgba(255,255,255,.72); --surface2:#ffffff;
+  --ink:#1d1d1f; --ink2:#3c3c43; --mut:#8a8a8e; --faint:#c7c7cc;
+  --hair:rgba(0,0,0,.08); --hair2:rgba(0,0,0,.05);
+  --blue:#0a84ff; --green:#30d158; --orange:#ff9f0a; --pink:#ff375f; --purple:#bf5af2; --teal:#40c8e0;
+  --alc:#e0a458; --hookah:#bf5af2; --vape:#40c8e0; --nic:#bf5af2;
+  --shadow:0 1px 3px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.06);
+  --sans:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#000000; --surface:rgba(28,28,30,.72); --surface2:#1c1c1e;
+  --ink:#f5f5f7; --ink2:#ebebf5; --mut:#8d8d93; --faint:#48484a;
+  --hair:rgba(255,255,255,.10); --hair2:rgba(255,255,255,.06);
+  --shadow:0 1px 3px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.4);
+}}
+:root[data-theme="dark"]{
+  --bg:#000000; --surface:rgba(28,28,30,.72); --surface2:#1c1c1e;
+  --ink:#f5f5f7; --ink2:#ebebf5; --mut:#8d8d93; --faint:#48484a;
+  --hair:rgba(255,255,255,.10); --hair2:rgba(255,255,255,.06);
+  --shadow:0 1px 3px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+/* overflow-x:clip не создаёт scroll-контейнер — sticky-шапка в «Советах» продолжает липнуть (#13) */
+html,body{overflow-x:clip;max-width:100%}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
+  font-variant-numeric:tabular-nums;padding-bottom:calc(78px + env(safe-area-inset-bottom));padding-top:env(safe-area-inset-top)}
+.num{font-variant-numeric:tabular-nums}
+::-webkit-scrollbar{width:0!important;height:0!important;display:none}
+*{scrollbar-width:none;-ms-overflow-style:none}
+.app{max-width:480px;margin:0 auto;padding:0 20px;min-height:100vh;min-height:100dvh}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;color:var(--mut)}
+.view{display:none}
+.view.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}} /* без transform — не ломает sticky */
+
+.top{display:flex;align-items:flex-end;justify-content:space-between;padding:16px 0 6px}
+.top .date{font-size:13px;color:var(--mut);font-weight:500}
+.top h1{font-size:34px;font-weight:700;letter-spacing:-.6px;margin-top:2px}
+.iconbtn{width:38px;height:38px;border-radius:50%;border:.5px solid var(--hair);background:var(--surface2);
+  color:var(--blue);font-size:17px;display:grid;place-items:center;cursor:pointer;flex:none}
+.iconbtn:active{transform:scale(.9)}
+.iconbtn svg{width:20px;height:20px}
+
+/* HOME */
+.tip{background:var(--surface2);border:.5px solid var(--hair);border-radius:16px;box-shadow:var(--shadow);
+  padding:13px 16px;margin-bottom:16px;font-size:14px;color:var(--ink2);line-height:1.45;display:flex;gap:10px;align-items:flex-start}
+.tip .b{color:var(--teal);flex:none}
+.bigbtn{width:100%;border:.5px solid var(--hair);border-radius:26px;background:var(--surface2);
+  box-shadow:var(--shadow);padding:22px;margin-bottom:14px;cursor:pointer;text-align:left;
+  display:flex;align-items:center;gap:18px;transition:transform .12s}
+.bigbtn:active{transform:scale(.98)}
+.bigbtn .emoji{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-size:28px;flex:none}
+.bigbtn .nm{font-size:22px;font-weight:600;letter-spacing:-.3px}
+.bigbtn .meta{font-size:14px;color:var(--mut);margin-top:2px}
+.bigbtn .meta b{color:var(--ink);font-weight:600}
+.bigbtn .plus{font-size:30px;color:var(--faint);font-weight:300;margin-left:auto}
+.e-alc{background:rgba(255,159,10,.14)} .e-hookah{background:rgba(191,90,242,.14)} .e-vape{background:rgba(64,200,224,.16)}
+.sosbig{width:100%;border:none;border-radius:26px;padding:20px;cursor:pointer;
+  background:linear-gradient(135deg,#0a84ff,#40c8e0);color:#fff;box-shadow:0 8px 26px rgba(10,132,255,.3);
+  display:flex;align-items:center;justify-content:center;gap:12px}
+.sosbig:active{transform:scale(.98)}
+.sosbig .t{font-size:19px;font-weight:600}.sosbig .s{font-size:13px;opacity:.9}
+
+/* cards */
+.card{background:var(--surface2);border:.5px solid var(--hair);border-radius:22px;box-shadow:var(--shadow);padding:20px;margin-bottom:16px}
+.card .ch{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:2px}
+.card .ch .t{font-size:16px;font-weight:600;letter-spacing:-.2px}
+.tap{cursor:pointer;transition:transform .12s}
+.tap:active{transform:scale(.99)}
+
+/* ring */
+.ringwrap{display:flex;flex-direction:column;align-items:center;padding:8px 0 4px}
+.ring{position:relative;width:200px;height:200px}
+.ring svg{transform:rotate(-90deg)}
+.ring .mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring .mid .big{font-size:52px;font-weight:700;letter-spacing:-2px;line-height:1}
+.ring .mid .lbl{font-size:13px;color:var(--mut);margin-top:4px;font-weight:500}
+.ring .mid .goal{font-size:12px;color:var(--teal);margin-top:6px;font-weight:600}
+.ringcap{text-align:center;font-size:14px;color:var(--ink2);margin-top:12px;line-height:1.5;padding:0 8px}
+
+/* sea of waves */
+.sea{position:relative;overflow:hidden;padding:0}
+.sea .seahead{padding:20px 20px 0}
+.sea .cnt{font-size:56px;font-weight:700;letter-spacing:-2px;line-height:1;margin-top:4px}
+.sea .cnt small{font-size:16px;color:var(--mut);font-weight:500;letter-spacing:0}
+.sea .st{font-size:14px;color:var(--ink2);line-height:1.5;margin-top:8px;padding-bottom:12px}
+.seawaves{width:100%;height:120px;display:block;margin-top:-6px}
+.seawave{animation:waveShift linear infinite}
+@keyframes waveShift{to{transform:translateX(var(--sh,-350px))}}
+@media(prefers-reduced-motion:reduce){.seawave{animation:none}}
+
+/* trio */
+.trio{display:flex;border-radius:18px;overflow:hidden;border:.5px solid var(--hair);background:var(--surface2);box-shadow:var(--shadow);margin-bottom:16px}
+.trio .c{flex:1;padding:16px 8px;text-align:center;border-right:.5px solid var(--hair);cursor:pointer;transition:transform .12s}
+.trio .c:active{transform:scale(.97)}
+.trio .c:last-child{border:0}
+.trio .n{font-size:28px;font-weight:700;letter-spacing:-1.2px}
+.trio .n small{font-size:12px;font-weight:500;color:var(--mut);letter-spacing:0}
+.trio .k{font-size:12px;color:var(--mut);margin-top:3px}
+
+/* segmented */
+.seg{display:flex;background:var(--hair2);border-radius:11px;padding:3px;gap:2px;margin-bottom:16px}
+.seg button{flex:1;border:none;background:transparent;color:var(--ink2);font-family:var(--sans);font-size:14px;font-weight:500;padding:8px;border-radius:9px;cursor:pointer}
+.seg button.on{background:var(--surface2);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1);font-weight:600}
+.seg.sub{margin-bottom:12px}
+
+/* bars */
+.legend{display:flex;gap:16px;font-size:12px;color:var(--mut);margin:0 4px 12px}
+.legend i{width:14px;height:3px;border-radius:2px;display:inline-block;margin-right:5px;vertical-align:middle}
+svg.bars{width:100%;height:180px;display:block}
+.blbl{font-size:9.5px;fill:var(--mut);font-family:var(--sans)}
+.gl{stroke:var(--hair2);stroke-width:1}
+
+/* insight/money */
+.insight{border-radius:16px;padding:15px 16px;font-size:14px;line-height:1.5;margin-bottom:16px;border:.5px solid}
+.insight.warn{background:rgba(255,159,10,.1);border-color:rgba(255,159,10,.25);color:var(--ink2)}
+.insight.ok{background:rgba(48,209,88,.1);border-color:rgba(48,209,88,.25);color:var(--ink2)}
+.insight b{color:var(--ink)}
+.money{display:flex;gap:12px;margin-bottom:16px}
+.money .mc{flex:1;background:var(--surface2);border:.5px solid var(--hair);border-radius:18px;box-shadow:var(--shadow);padding:16px 14px;cursor:pointer;transition:transform .12s}
+.money .mc:active{transform:scale(.98)}
+.money .mc .k{font-size:12px;color:var(--mut)}
+.money .mc .v{font-size:26px;font-weight:700;letter-spacing:-1px;margin-top:4px}
+.money .mc .v small{font-size:13px;color:var(--mut);font-weight:500}
+.money .mc.save .v{color:var(--green)}
+
+/* quote */
+.quote{background:var(--surface2);border:.5px solid var(--hair);border-radius:22px;box-shadow:var(--shadow);padding:24px 22px;margin-bottom:16px;text-align:center}
+.quote .q{font-size:19px;font-weight:600;letter-spacing:-.3px;line-height:1.4}
+.quote .a{font-size:13px;color:var(--mut);margin-top:12px}
+
+/* limits */
+.limrow{padding:14px 0;border-top:.5px solid var(--hair)}
+.limrow:first-child{border:0;padding-top:4px}
+.limrow .lt{display:flex;justify-content:space-between;align-items:baseline;font-size:14px}
+.limrow .lt .n{font-weight:600}.limrow .lt .c{font-size:13px;color:var(--mut)}
+.limrow .lt .c b{color:var(--ink)}
+.track{height:8px;border-radius:99px;background:var(--hair2);margin-top:8px;overflow:hidden}
+.track>i{display:block;height:100%;border-radius:99px;transition:width .5s cubic-bezier(.32,.72,0,1)}
+
+/* calendar */
+.calnav{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.calnav .arrow{width:38px;height:38px;border-radius:50%;border:.5px solid var(--hair);background:var(--surface2);color:var(--blue);font-size:18px;cursor:pointer}
+.calnav .lbl{font-size:17px;font-weight:600}
+.calgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.dow{text-align:center;font-size:11px;color:var(--mut);font-weight:600;padding-bottom:4px}
+.daycell{aspect-ratio:1;border:.5px solid var(--hair);border-radius:13px;background:var(--surface2);cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;padding:2px;transition:transform .1s}
+.daycell:active{transform:scale(.92)}
+.daycell.blank{border:none;background:transparent;cursor:default}
+.daycell.today{border-color:var(--blue);border-width:1.5px}
+.daycell.other{opacity:.35}
+.daycell .dnum{font-size:15px;font-weight:600}
+.daycell .dots{display:flex;gap:3px;margin-top:3px;height:6px}
+.daycell .dots i{width:5px;height:5px;border-radius:50%}
+.legend2{display:flex;gap:16px;justify-content:center;font-size:12px;color:var(--mut);margin-top:16px}
+.legend2 i{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:5px;vertical-align:middle}
+.calhint{text-align:center;font-size:12px;color:var(--mut);margin-top:12px}
+
+/* day sheet entries */
+.entrow{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:.5px solid var(--hair)}
+.entrow:last-child{border:0}
+.entrow .ei{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:20px;flex:none}
+.entrow .ed{flex:1}
+.entrow .ed .en{font-size:15px;font-weight:600}
+.entrow .ed .em{font-size:12px;color:var(--mut);margin-top:1px}
+.mini{display:flex;align-items:center;border:.5px solid var(--hair);border-radius:10px;overflow:hidden}
+.mini button{width:34px;height:34px;border:none;background:var(--surface2);font-size:17px;color:var(--blue);cursor:pointer}
+.mini .mv{min-width:30px;text-align:center;font-size:15px;font-weight:700}
+.delx{width:34px;height:34px;border-radius:9px;border:none;background:var(--hair2);color:var(--pink);font-size:15px;cursor:pointer;flex:none}
+
+/* add-type buttons (день) */
+.dayfoot{display:flex;flex-direction:column;gap:10px}
+.dayfoot .fl{font-size:13px;color:var(--mut);font-weight:500;text-align:center}
+.addtypes{display:flex;gap:8px}
+.addtype{flex:1;border:.5px solid var(--hair);background:var(--surface2);border-radius:14px;padding:12px 6px;font-family:var(--sans);
+  font-size:13px;font-weight:600;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px;transition:transform .12s}
+.addtype:active{transform:scale(.95)}
+.addtype .ic{font-size:20px}
+.addtype.a-alc{border-color:rgba(255,159,10,.5)} .addtype.a-alc .ic{filter:none}
+.addtype.a-hookah{border-color:rgba(191,90,242,.5)}
+.addtype.a-vape{border-color:rgba(64,200,224,.5)}
+
+/* health */
+.hgrid{display:flex;gap:10px;margin-bottom:16px}
+.hgrid .hc{flex:1;background:var(--surface2);border:.5px solid var(--hair);border-radius:18px;box-shadow:var(--shadow);padding:15px 12px;text-align:center;cursor:pointer;transition:transform .12s}
+.hgrid .hc:active{transform:scale(.97)}
+.hgrid .hc .em{font-size:20px}
+.hgrid .hc .n{font-size:22px;font-weight:700;letter-spacing:-1px;margin-top:6px}
+.hgrid .hc .n small{font-size:12px;color:var(--mut);font-weight:500}
+.hgrid .hc .k{font-size:11px;color:var(--mut);margin-top:2px}
+.mstone{display:flex;gap:14px;padding:15px 0;border-bottom:.5px solid var(--hair);align-items:flex-start;cursor:pointer}
+.mstone:last-child{border:0}
+.mstone .dot{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:13px;border:2px solid var(--hair);color:var(--faint);margin-top:1px}
+.mstone.done .dot{background:var(--green);border-color:var(--green);color:#fff}
+.mstone .when{font-size:12px;font-weight:600;color:var(--mut)}
+.mstone.done .when{color:var(--green)}
+.mstone .txt{font-size:15px;font-weight:500;margin-top:1px;letter-spacing:-.2px}
+.mstone:not(.done) .txt{color:var(--ink2)}
+.mstone .chev{color:var(--faint);font-size:15px;align-self:center}
+
+/* knowledge (Советы) */
+.katbar{position:sticky;top:0;z-index:20;display:flex;gap:8px;overflow-x:auto;padding:10px 20px 12px;
+  margin:0 -20px;background:var(--bg)}
+.katbar button{flex:none;border:.5px solid var(--hair);background:var(--surface2);border-radius:99px;padding:8px 15px;font-family:var(--sans);font-size:14px;font-weight:500;color:var(--ink2);cursor:pointer}
+.katbar button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.kcard{background:var(--surface2);border:.5px solid var(--hair);border-radius:20px;box-shadow:var(--shadow);padding:18px 20px;margin-bottom:12px;cursor:pointer;transition:transform .12s}
+.kcard:active{transform:scale(.985)}
+.kcard .tag{font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.kcard h3{font-size:18px;font-weight:600;letter-spacing:-.3px;margin:7px 0 5px;line-height:1.25}
+.kcard h3 .orig{font-weight:500;font-size:15px}
+.kcard .prev{font-size:14px;color:var(--mut);line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* tab bar */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--surface);backdrop-filter:blur(30px) saturate(180%);-webkit-backdrop-filter:blur(30px) saturate(180%);border-top:.5px solid var(--hair);padding-bottom:env(safe-area-inset-bottom)}
+.tabbar .row{max-width:480px;margin:0 auto;display:flex}
+.tabbar button{flex:1;background:none;border:none;padding:9px 0 8px;cursor:pointer;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:4px;font-family:var(--sans)}
+.tabbar button.on{color:var(--blue)}
+.tabbar .ti{width:25px;height:25px;display:grid;place-items:center}
+.tabbar .ti svg{width:25px;height:25px}
+.tabbar .tl{font-size:10px;font-weight:500}
+
+/* sheets */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.4);backdrop-filter:blur(2px);z-index:60;display:none;align-items:flex-end;justify-content:center}
+.scrim.on{display:flex}
+@media(min-width:520px){.scrim{align-items:center}}
+.sheet{background:var(--surface2);width:100%;max-width:480px;border-radius:38px 38px 0 0;display:flex;flex-direction:column;max-height:calc(85vh - env(safe-area-inset-top));max-height:calc(100dvh - env(safe-area-inset-top) - 34px);overflow:hidden;animation:up .38s cubic-bezier(.32,.72,0,1)}
+@media(min-width:520px){.sheet{border-radius:34px}}
+@keyframes up{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.sh-head{flex:none;padding:14px 20px 12px;border-bottom:.5px solid var(--hair);position:relative;background:var(--surface2)}
+.grabber{width:38px;height:5px;border-radius:3px;background:var(--faint);margin:0 auto 12px;opacity:.6}
+.sh-head h2{font-size:22px;font-weight:700;letter-spacing:-.4px;padding-right:40px}
+.closeb{position:absolute;top:24px;right:20px;width:30px;height:30px;border-radius:50%;border:none;background:var(--hair2);color:var(--mut);font-size:16px;cursor:pointer;display:grid;place-items:center}
+.closeb:active{transform:scale(.9)}
+.sh-body{overflow-y:auto;padding:20px;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.sh-foot{flex:none;padding:14px 20px calc(18px + env(safe-area-inset-bottom));border-top:.5px solid var(--hair);background:var(--surface2)}
+
+.shtip{font-size:13px;color:var(--mut);line-height:1.45;margin:0 0 18px;padding:11px 13px;background:var(--hair2);border-radius:12px}
+.field{margin-bottom:20px}
+.field.center{text-align:center}
+.field .fl{font-size:13px;color:var(--mut);margin-bottom:9px;font-weight:500;display:flex;align-items:center;gap:8px}
+.field.center .fl{justify-content:center}
+.field .hint{font-size:12px;color:var(--mut);line-height:1.4;margin-top:8px}
+.stepper{display:flex;align-items:center;border:.5px solid var(--hair);border-radius:16px;overflow:hidden;width:fit-content}
+.field.center .stepper{margin:0 auto}
+.stepper button{width:54px;height:54px;border:none;background:var(--surface2);font-size:26px;color:var(--acc,var(--blue));cursor:pointer}
+.stepper button:active{background:var(--hair2)}
+.stepper .v{min-width:84px;text-align:center;font-size:30px;font-weight:700;letter-spacing:-1px;color:var(--acc,var(--ink))}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.field.center .chips{justify-content:center}
+.chip{border:.5px solid var(--hair);background:var(--surface2);border-radius:99px;padding:9px 14px;font-size:14px;color:var(--ink2);cursor:pointer;font-family:var(--sans)}
+.chip.on{background:var(--acc,var(--blue));border-color:var(--acc,var(--blue));color:#fff}
+.inp{width:100%;border:.5px solid var(--hair);background:var(--surface2);border-radius:14px;padding:13px 15px;font-family:var(--sans);font-size:16px;color:var(--ink)}
+.inp:focus{outline:none;border-color:var(--acc,var(--blue))}
+.btn{width:100%;border:none;border-radius:16px;padding:16px;font-family:var(--sans);font-size:17px;font-weight:600;cursor:pointer}
+.btn.primary{background:var(--acc,var(--blue));color:#fff}.btn.primary:active{transform:scale(.98)}
+.btn.dim{background:var(--hair2);color:var(--ink)}
+
+/* type switcher + HALT (форма лога) */
+.typeseg{display:flex;gap:8px;margin-bottom:16px}
+.typeseg button{flex:1;border:.5px solid var(--hair);background:var(--surface2);border-radius:14px;padding:12px 4px;
+  font-family:var(--sans);font-size:13px;font-weight:600;color:var(--ink2);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px;transition:transform .12s}
+.typeseg button:active{transform:scale(.95)}
+.typeseg button .ic{font-size:20px}
+.typeseg button.on{color:#fff}
+.typeseg button.on[data-t="alcohol"]{background:var(--alc);border-color:var(--alc)}
+.typeseg button.on[data-t="hookah"]{background:var(--hookah);border-color:var(--hookah)}
+.typeseg button.on[data-t="vape"]{background:var(--vape);border-color:var(--vape)}
+.qmark{width:20px;height:20px;border-radius:50%;border:none;background:var(--hair2);color:var(--mut);font-size:12px;font-weight:700;cursor:pointer;display:grid;place-items:center;font-family:var(--sans)}
+.haltline{font-size:12px;color:var(--mut);line-height:1.4;margin-bottom:10px}
+.fsec{font-size:19px;font-weight:700;letter-spacing:-.35px;color:var(--ink);margin:2px 0 14px;display:flex;align-items:center;gap:8px}
+.fsec .fopt{font-size:13px;font-weight:500;color:var(--mut);letter-spacing:0}
+.fdiv{border-top:.5px solid var(--hair);margin:22px -20px 20px}
+.chip.frz{padding:11px 20px;font-size:15px;font-weight:600}
+.chip.frz.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.chip.frz:disabled{opacity:.45;pointer-events:none}
+
+/* surf */
+.surf{text-align:center;padding:6px 4px}
+.surf .lead{font-size:14px;color:var(--mut);line-height:1.5;margin-bottom:18px}
+.breath{width:170px;height:170px;margin:6px auto;display:grid;place-items:center}
+.breath .core{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#5ac8fa,#0a84ff);animation:br 9s ease-in-out infinite;box-shadow:0 10px 40px rgba(10,132,255,.4)}
+@keyframes br{0%,100%{transform:scale(.62)}50%{transform:scale(1)}}
+.blabel{font-size:14px;color:var(--mut);height:20px;margin-top:8px;font-weight:500}
+.tcount{font-size:46px;font-weight:700;letter-spacing:-2px;margin-top:4px}
+.sline{font-size:15px;line-height:1.5;margin:16px 8px 6px;min-height:44px;color:var(--ink2)}
+.sline b{color:var(--blue)}
+@media(prefers-reduced-motion:reduce){.breath .core{animation:none;transform:scale(.85)}}
+
+/* detail */
+.kdetail .tag{font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.kdetail .orig{font-size:15px;color:var(--mut);margin:6px 0 16px;font-weight:500}
+.kdetail p{font-size:16px;line-height:1.6;color:var(--ink2);margin-bottom:14px}
+.kdetail p b{color:var(--ink)}
+
+/* settings — Apple-стиль сгруппированных списков (#15) */
+.grouplabel{font-size:13px;font-weight:600;letter-spacing:.3px;color:var(--mut);text-transform:uppercase;margin:22px 4px 8px}
+.grouplabel:first-child{margin-top:2px}
+.ghelp{font-size:12px;color:var(--mut);line-height:1.5;margin:-2px 4px 8px}
+.grp{background:var(--surface2);border:.5px solid var(--hair);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.grow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;border-top:.5px solid var(--hair)}
+.grp .grow:first-child,.grp .drow:first-child{border-top:0}
+.grow label,.grow>span{font-size:16px}
+.grow .ghint{font-size:12px;color:var(--mut);margin-top:3px;line-height:1.4}
+.grow.col{flex-direction:column;align-items:stretch;gap:10px}
+.ctrl{display:flex;align-items:center;gap:8px}
+.ctrl .unit{font-size:13px;color:var(--mut);min-width:40px}
+.drow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 16px;border-top:.5px solid var(--hair)}
+.drow label{font-size:16px}
+.grow.act{width:100%;border:none;border-top:.5px solid var(--hair);text-align:left;font-family:var(--sans);font-size:16px;color:var(--blue);cursor:pointer;justify-content:flex-start;background:var(--surface2)}
+.grow.act:active{background:var(--hair2)}
+/* инпуты одинакового размера + font-size:16px убирает авто-зум iOS при фокусе (#15) */
+.f-input{width:150px;height:44px;border:.5px solid var(--hair);background:var(--surface2);border-radius:11px;padding:0 12px;
+  font-family:var(--sans);font-size:16px;color:var(--ink);text-align:right;flex:none}
+.f-input[type=date]{text-align:left;-webkit-appearance:none;appearance:none;min-width:150px}
+.f-input:focus{outline:none;border-color:var(--blue)}
+.themeseg{display:flex;background:var(--hair2);border-radius:11px;padding:3px;gap:2px}
+.themeseg button{flex:1;border:none;background:transparent;color:var(--ink2);font-family:var(--sans);font-size:14px;font-weight:500;padding:9px;border-radius:9px;cursor:pointer}
+.themeseg button.on{background:var(--surface2);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.wipe{width:100%;background:none;border:none;color:var(--pink);font-size:15px;padding:16px 0 4px;cursor:pointer;font-family:var(--sans)}
+.disclaim{text-align:center;font-size:12px;color:var(--mut);line-height:1.6;margin:24px 6px 8px}
+
+.toast{position:fixed;bottom:calc(92px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%) translateY(10px);background:var(--ink);color:var(--bg);padding:13px 20px;border-radius:20px;font-size:14px;font-weight:500;z-index:80;opacity:0;transition:.3s cubic-bezier(.32,.72,0,1);pointer-events:none;max-width:90%;text-align:center;line-height:1.4;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ONBOARDING */
+.onb{position:fixed;inset:0;background:var(--bg);z-index:200;display:none;flex-direction:column}
+.onb.on{display:flex}
+.onbTop{flex:none;display:flex;justify-content:flex-end;padding:calc(14px + env(safe-area-inset-top)) 20px 4px}
+.onbSkip{border:none;background:none;color:var(--mut);font-family:var(--sans);font-size:15px;font-weight:500;cursor:pointer;padding:8px}
+.onbTrack{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.onbPage{flex:0 0 100%;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 30px;text-align:center;max-width:480px;margin:0 auto;box-sizing:border-box}
+.onbArt{width:150px;height:150px;flex:none;margin-bottom:26px}
+.onbPage h2{font-size:25px;font-weight:700;letter-spacing:-.4px;margin-bottom:12px}
+.onbPage p{font-size:15px;color:var(--ink2);line-height:1.55;max-width:320px}
+.onbInstall{margin-top:20px;width:100%;max-width:320px;background:var(--surface2);border:.5px solid var(--hair);border-radius:20px;box-shadow:var(--shadow);padding:14px 16px;display:flex;gap:12px;align-items:center;text-align:left}
+.onbInstall svg{width:34px;height:34px;flex:none}
+.onbInstall .t{font-size:13.5px;color:var(--ink2);line-height:1.5}
+.onbInstall .t b{color:var(--ink);font-weight:600}
+.onbFoot{flex:none;padding:8px 24px calc(20px + env(safe-area-inset-bottom))}
+.onbDots{flex:none;display:flex;justify-content:center;gap:7px;padding-bottom:14px}
+.onbDots i{width:7px;height:7px;border-radius:50%;background:var(--faint);transition:.25s;display:block}
+.onbDots i.on{background:var(--blue);width:18px;border-radius:4px}
+.onbReplay{width:100%;background:none;border:none;color:var(--blue);font-size:15px;padding:16px 0 4px;cursor:pointer;font-family:var(--sans)}
+.onbReplay:active{opacity:.6}
+.demobadge{position:fixed;top:calc(10px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:150;
+  background:var(--purple);color:#fff;font-size:12px;font-weight:700;letter-spacing:.5px;padding:8px 16px;border-radius:99px;
+  box-shadow:var(--shadow);display:none;cursor:pointer;border:none;font-family:var(--sans)}
+.demobadge.on{display:block}
+</style>
+</head>
+<body>
+<div class="app">
+
+<!-- ДОБАВИТЬ -->
+<div class="view on" id="v-home">
+  <div class="top"><div><div class="date" id="homeDate">—</div><h1>Добавить</h1></div></div>
+  <div class="tip tap" data-tip="Каждый день здесь новая короткая мысль-опора. Тапни — просто напоминание, не задание."><span class="b">◆</span><span id="tipText">—</span></div>
+  <button class="bigbtn" data-log="alcohol"><div class="emoji e-alc">🍷</div>
+    <div><div class="nm">Алкоголь</div><div class="meta">сегодня <b id="hAlc">0</b> · неделя <b id="hwAlc">0</b> порц</div></div><div class="plus">+</div></button>
+  <button class="bigbtn" data-log="hookah"><div class="emoji e-hookah">💨</div>
+    <div><div class="nm">Кальян</div><div class="meta">сегодня <b id="hHookah">0</b> · неделя <b id="hwHookah">0</b> сес</div></div><div class="plus">+</div></button>
+  <button class="bigbtn" data-log="vape"><div class="emoji e-vape">🔋</div>
+    <div><div class="nm">Вейп</div><div class="meta">сегодня <b id="hVape">0</b> · неделя <b id="hwVape">0</b> сес</div></div><div class="plus">+</div></button>
+  <button class="sosbig" id="sosBtn"><span style="font-size:22px">🌊</span>
+    <div><div class="t">Тянет прямо сейчас</div><div class="s">переждать волну — 20 минут</div></div></button>
+</div>
+
+<!-- ПРОГРЕСС -->
+<div class="view" id="v-stats">
+  <div class="top"><div><div class="date">Твой курс</div><h1>Прогресс</h1></div>
+    <button class="iconbtn" id="openSet" aria-label="Настройки">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3.2"/><path d="M12 3.5v2M12 18.5v2M3.5 12h2M18.5 12h2M6 6l1.4 1.4M16.6 16.6L18 18M18 6l-1.4 1.4M7.4 16.6L6 18" stroke-linecap="round"/></svg>
+    </button></div>
+
+  <!-- 1. Море волн -->
+  <div class="card sea tap" data-tip="Каждая пережитая тяга — одна «волна». Море растёт с каждым разом, когда ты переждал позыв, а не сорвался.">
+    <div class="seahead"><div class="ch"><div class="t">Моё море волн</div></div>
+      <div class="cnt num" id="waveCnt">0<small> волн пройдено</small></div>
+      <div class="st" id="waveState">—</div></div>
+    <svg class="seawaves" id="seawaves" viewBox="0 0 350 120" preserveAspectRatio="none"></svg>
+  </div>
+
+  <!-- 2. Кольцо чистых минут -->
+  <div class="card tap" data-tip="Время без алкоголя и никотина сразу. Кольцо заполняется до следующей вехи восстановления связки.">
+    <div class="ringwrap"><div class="ring">
+      <svg width="200" height="200" viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="84" fill="none" stroke="var(--hair)" stroke-width="16"/>
+        <circle id="ringFill" cx="100" cy="100" r="84" fill="none" stroke="var(--teal)" stroke-width="16" stroke-linecap="round" stroke-dasharray="527.8" stroke-dashoffset="527.8" style="transition:stroke-dashoffset .9s cubic-bezier(.32,.72,0,1)"/>
+      </svg>
+      <div class="mid"><div class="big num" id="ringBig">0</div><div class="lbl" id="ringLbl">начни отсчёт</div><div class="goal" id="ringGoal">—</div></div>
+    </div><div class="ringcap" id="ringCap">—</div></div>
+  </div>
+
+  <!-- 3+4. История: календарь + столбцы в одном блоке -->
+  <div class="card">
+    <div class="ch" style="padding:0 0 12px"><div class="t">История</div></div>
+    <div class="seg" id="histMode"><button data-hm="cal" class="on">Календарь</button><button data-hm="bars">Столбцы</button></div>
+
+    <div id="histCal">
+      <div class="calnav"><button class="arrow" id="calPrev">‹</button><div class="lbl" id="calLbl">—</div><button class="arrow" id="calNext">›</button></div>
+      <div class="calgrid" id="calDow"></div>
+      <div class="calgrid" id="calGrid" style="margin-top:6px"></div>
+      <div class="legend2"><span><i style="background:var(--alc)"></i>алкоголь</span><span><i style="background:var(--hookah)"></i>кальян</span><span><i style="background:var(--vape)"></i>вейп</span></div>
+      <div class="calhint">Тап по дню — добавить или поправить запись</div>
+    </div>
+
+    <div id="histBars" style="display:none">
+      <div class="seg sub" id="rangeSeg"><button data-range="week" class="on">Неделя</button><button data-range="month">Месяц</button><button data-range="year">Год</button></div>
+      <div class="legend"><span><i style="background:var(--alc)"></i>алкоголь</span><span><i style="background:var(--nic)"></i>никотин</span></div>
+      <svg class="bars" id="bars" viewBox="0 0 340 180" preserveAspectRatio="none"></svg>
+    </div>
+  </div>
+
+  <!-- 7. Деньги -->
+  <div class="money">
+    <div class="mc tap" data-tip="Сколько ты потратил на алкоголь и никотин за эту неделю — из поля «Потрачено» при записи.">
+      <div class="k">Потрачено · нед</div><div class="v num" id="spentW">0<small> ₽</small></div></div>
+    <div class="mc save tap" data-tip="Твои обычные недельные траты (из настроек) минус факт этой недели. Пусто — задай базу в ⚙.">
+      <div class="k">Сэкономлено · нед</div><div class="v num" id="savedW">—</div></div>
+  </div>
+
+  <!-- 9. Цитата-разделитель -->
+  <div class="quote"><div class="q" id="qText">—</div><div class="a" id="qAuth"></div></div>
+
+  <!-- 8. Итоги недели -->
+  <div class="eyebrow" style="margin:0 4px 10px">Итоги недели</div>
+  <div class="trio">
+    <div class="c" data-tip="Порции алкоголя за текущую неделю."><div class="n num" id="sAlc">0<small> порц</small></div><div class="k">алкоголь / нед</div></div>
+    <div class="c" data-tip="Сессии кальяна и вейпа за неделю."><div class="n num" id="sNic">0<small> сес</small></div><div class="k">никотин / нед</div></div>
+    <div class="c" data-tip="Во сколько раз больше никотина в дни с алкоголем. Выше 1.3 — одно тянет другое."><div class="n num" id="sCoef">—</div><div class="k">коэф. сцепки</div></div>
+  </div>
+
+  <div class="insight warn tap" id="couple" data-tip="Сцепка: алкоголь снимает тормоза и будит рефлекс тяги к никотину. Считаем, чтобы видеть связь.">Логируй пару дней — покажу закономерности.</div>
+
+  <div class="card tap" data-tip="Факт за неделю против твоей цели. Красный — превышение: это данные, а не приговор.">
+    <div class="ch" style="margin-bottom:6px"><div class="t">Недельные лимиты</div><span class="eyebrow" id="wReset" style="font-size:11px">—</span></div><div id="limits"></div></div>
+
+  <button class="onbReplay" id="demoBtn" style="color:var(--purple)">Демо-режим: показать пример данных</button>
+  <button class="onbReplay" id="onbReplay" style="padding-top:6px">Показать введение заново</button>
+</div>
+
+<!-- ЗДОРОВЬЕ -->
+<div class="view" id="v-health">
+  <div class="top"><div><div class="date">Что восстанавливается</div><h1>Здоровье</h1></div></div>
+  <div class="hgrid">
+    <div class="hc" data-tip="Сколько прошло с последней записи алкоголя."><div class="em">🍷</div><div class="n num" id="cAlc">—</div><div class="k">без алкоголя</div></div>
+    <div class="hc" data-tip="Сколько прошло с последней записи кальяна или вейпа."><div class="em">💨</div><div class="n num" id="cNic">—</div><div class="k">без никотина</div></div>
+    <div class="hc" data-tip="Время, когда чисто и от алкоголя, и от никотина одновременно."><div class="em">✦</div><div class="n num" id="cBoth">—</div><div class="k">чистая связка</div></div>
+  </div>
+  <div class="seg" id="healthSeg"><button data-h="nic" class="on">Никотин</button><button data-h="alc">Алкоголь</button><button data-h="both">Вместе</button></div>
+  <div class="card"><div id="mstones"></div></div>
+  <div class="disclaim" id="srcNote"></div>
+</div>
+
+<!-- СОВЕТЫ -->
+<div class="view" id="v-know">
+  <div class="top"><div><div class="date">Короткие карточки, без нотаций</div><h1>Советы</h1></div></div>
+  <div class="katbar" id="katbar"></div>
+  <div id="klist"></div>
+  <div class="disclaim">Это поддержка и объяснение механики, а не лечение. Тяжело держать — врач и специалист это нормальный шаг.</div>
+</div>
+
+</div>
+
+<nav class="tabbar"><div class="row">
+  <button data-tab="home" class="on"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8.5v7M8.5 12h7"/></svg></span><span class="tl">Добавить</span></button>
+  <button data-tab="stats"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 20V13M12 20V5M19 20v-9"/></svg></span><span class="tl">Прогресс</span></button>
+  <button data-tab="health"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12,20.5C9,17.5 3,13 3,8.5C3,5.5 5.5,3.3 8.3,3.3C10,3.3 11.3,4.2 12,5.5C12.7,4.2 14,3.3 15.7,3.3C18.5,3.3 21,5.5 21,8.5C21,13 15,17.5 12,20.5Z"/><path d="M17.6,15.9Q18.1,17.9 20.1,18.4Q18.1,18.9 17.6,20.9Q17.1,18.9 15.1,18.4Q17.1,17.9 17.6,15.9Z" fill="currentColor" stroke="none"/></svg></span><span class="tl">Здоровье</span></button>
+  <button data-tab="know"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 18h5M10.5 21h3"/><path d="M12 3a6 6 0 0 0-3.7 10.7c.6.5 1 1.2 1.1 2h5.2c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3z"/></svg></span><span class="tl">Советы</span></button>
+</div></nav>
+
+<!-- LOG SHEET -->
+<div class="scrim" id="logScrim"><div class="sheet" id="logSheet">
+  <div class="sh-head"><div class="grabber"></div><h2 id="logTitle">Запись</h2><button class="closeb sheet-x">✕</button></div>
+  <div class="sh-body">
+    <div class="fsec">Что и сколько</div>
+    <div class="typeseg" id="typeSeg">
+      <button data-t="alcohol"><span class="ic">🍷</span>Алкоголь</button>
+      <button data-t="hookah"><span class="ic">💨</span>Кальян</button>
+      <button data-t="vape"><span class="ic">🔋</span>Вейп</button>
+    </div>
+    <div class="shtip" id="logTip"></div>
+    <div class="field center" style="margin-bottom:6px"><div class="fl" id="amtLbl">Сколько</div>
+      <div class="stepper"><button id="mMinus">−</button><span class="v num" id="mVal">1</span><button id="mPlus">+</button></div></div>
+    <div class="fdiv"></div>
+    <div class="fsec">Стрик <button class="qmark" id="frzInfo">?</button></div>
+    <div class="field center" style="margin-bottom:6px">
+      <button class="chip frz" id="frzChip">🧊 Заморозить стрик</button>
+      <div class="hint" id="frzHint"></div></div>
+    <div class="fdiv"></div>
+    <div class="fsec">По желанию <span class="fopt">можно пропустить</span></div>
+    <div class="field"><div class="fl">Что подтолкнуло · HALT <button class="qmark" id="haltInfo">?</button></div>
+      <div class="haltline">HALT — Hungry · Angry · Lonely · Tired: частые скрытые причины тяги. Тапни «?» — расшифрую метки.</div>
+      <div class="chips" id="trigChips"></div></div>
+    <div class="field"><div class="fl">Потрачено, ₽ <span style="opacity:.6">— по желанию</span></div>
+      <input class="inp num" id="spendInp" type="number" inputmode="numeric" placeholder="необязательно">
+      <div class="hint" id="spendHint"></div></div>
+    <div class="field"><div class="fl">Заметка</div><input class="inp" id="noteInp" placeholder="контекст, если хочешь"></div>
+  </div>
+  <div class="sh-foot"><button class="btn primary" id="logSave">Записать</button></div>
+</div></div>
+
+<!-- SURF -->
+<div class="scrim" id="surfScrim"><div class="sheet">
+  <div class="sh-head"><div class="grabber"></div><h2>Волна тяги</h2><button class="closeb" id="surfXtop">✕</button></div>
+  <div class="sh-body surf">
+    <div class="lead">Позыв пикует и спадает за 20–30 минут, если не подкармливать. Дыши вместе с кругом.</div>
+    <div class="breath"><div class="core"></div></div>
+    <div class="blabel num" id="bLabel">вдох…</div>
+    <div class="tcount num" id="surfTime">20:00</div>
+    <div class="sline" id="sLine"></div>
+  </div>
+  <div class="sh-foot" style="display:flex;gap:10px">
+    <button class="btn dim" id="surfGave" style="flex:1">Сорвался</button>
+    <button class="btn primary" id="surfWon" style="flex:1.4">Отпустило 🌊</button>
+  </div>
+</div></div>
+
+<!-- DAY SHEET -->
+<div class="scrim" id="dayScrim"><div class="sheet">
+  <div class="sh-head"><div class="grabber"></div><h2 id="dayTitle">День</h2><button class="closeb sheet-x">✕</button></div>
+  <div class="sh-body"><div id="dayList"></div></div>
+  <div class="sh-foot dayfoot">
+    <div class="fl">Добавить на этот день</div>
+    <div class="addtypes">
+      <button class="addtype a-alc" data-add="alcohol"><span class="ic">🍷</span>Алкоголь</button>
+      <button class="addtype a-hookah" data-add="hookah"><span class="ic">💨</span>Кальян</button>
+      <button class="addtype a-vape" data-add="vape"><span class="ic">🔋</span>Вейп</button>
+    </div>
+  </div>
+</div></div>
+
+<!-- KNOW DETAIL -->
+<div class="scrim" id="kScrim"><div class="sheet">
+  <div class="sh-head"><div class="grabber"></div><h2 id="kTitle">—</h2><button class="closeb sheet-x">✕</button></div>
+  <div class="sh-body kdetail" id="kBody"></div>
+</div></div>
+
+<!-- HEALTH DETAIL -->
+<div class="scrim" id="hScrim"><div class="sheet">
+  <div class="sh-head"><div class="grabber"></div><h2 id="hTitle">—</h2><button class="closeb sheet-x">✕</button></div>
+  <div class="sh-body kdetail" id="hBody"></div>
+</div></div>
+
+<!-- SETTINGS -->
+<div class="scrim" id="setScrim"><div class="sheet">
+  <div class="sh-head"><div class="grabber"></div><h2>Настройки</h2><button class="closeb sheet-x">✕</button></div>
+  <div class="sh-body">
+    <div class="grouplabel">Оформление</div>
+    <div class="grp"><div class="grow col"><span>Тема</span>
+      <div class="themeseg" id="themeSeg"><button data-th="auto" class="on">Авто</button><button data-th="light">Светлая</button><button data-th="dark">Тёмная</button></div></div></div>
+
+    <div class="grouplabel">Недельные лимиты · цель по снижению</div>
+    <div class="grp">
+      <div class="grow"><label for="limAlc">🍷 Алкоголь</label><div class="ctrl"><input class="f-input num" type="number" inputmode="numeric" min="0" id="limAlc"><span class="unit">порц</span></div></div>
+      <div class="grow"><label for="limHookah">💨 Кальян</label><div class="ctrl"><input class="f-input num" type="number" inputmode="numeric" min="0" id="limHookah"><span class="unit">сес</span></div></div>
+      <div class="grow"><label for="limVape">🔋 Вейп</label><div class="ctrl"><input class="f-input num" type="number" inputmode="numeric" min="0" id="limVape"><span class="unit">сес</span></div></div>
+    </div>
+
+    <div class="grouplabel">Экономия</div>
+    <div class="grp"><div class="grow col"><label for="baseline">Обычные траты до сокращения</label>
+      <div class="ghint">₽ в неделю на всё вместе. Экономия = эта база минус факт недели.</div>
+      <div class="ctrl" style="justify-content:flex-end"><input class="f-input num" type="number" inputmode="numeric" min="0" id="baseline"><span class="unit">₽/нед</span></div></div></div>
+
+    <div class="grouplabel">Отметить задним числом</div>
+    <div class="ghelp">Поставь дату последнего раза — сдвинет счётчики «без …» на вкладке «Здоровье». Отдельные прошлые дни удобнее добавлять прямо в календаре на «Прогрессе».</div>
+    <div class="grp">
+      <div class="drow"><label>🍷 Алкоголь</label><input class="f-input" type="date" id="lastAlc"></div>
+      <div class="drow"><label>💨 Кальян</label><input class="f-input" type="date" id="lastHookah"></div>
+      <div class="drow"><label>🔋 Вейп</label><input class="f-input" type="date" id="lastVape"></div>
+    </div>
+    <button class="btn dim" id="applyLast" style="margin-top:12px">Применить даты</button>
+
+    <div class="grouplabel">Данные</div>
+    <div class="grp">
+      <button class="grow act" id="expBtn">⤓ Экспорт бэкапа (JSON)</button>
+      <button class="grow act" id="impBtn">⤒ Импорт из файла</button>
+    </div>
+    <input type="file" id="impFile" accept="application/json,.json" style="display:none">
+  </div>
+  <div class="sh-foot"><button class="btn primary" id="setSave">Сохранить</button><button class="wipe" id="wipe">Стереть все данные</button></div>
+</div></div>
+
+<!-- ONBOARDING -->
+<div class="onb" id="onbOverlay">
+  <div class="onbTop"><button class="onbSkip" id="onbSkip">Пропустить</button></div>
+  <div class="onbTrack" id="onbTrack">
+
+    <section class="onbPage">
+      <svg class="onbArt" viewBox="0 0 150 150">
+        <circle cx="75" cy="75" r="68" fill="rgba(64,200,224,.14)"/>
+        <circle cx="75" cy="75" r="44" fill="none" stroke="var(--teal)" stroke-width="4" stroke-dasharray="3 11" stroke-linecap="round"/>
+        <path d="M38 78 Q50 58 62 78 T86 78 T110 78" fill="none" stroke="var(--teal)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h2>Тяга — это волна</h2>
+      <p>Обычный трекер просто считает дни. Здесь есть таймер на 20 минут с дыханием, который проводит тебя через пик тяги — вместо того чтобы просто ждать и терпеть.</p>
+    </section>
+
+    <section class="onbPage">
+      <svg class="onbArt" viewBox="0 0 150 150">
+        <circle cx="75" cy="75" r="68" fill="rgba(191,90,242,.12)"/>
+        <circle cx="60" cy="75" r="29" fill="none" stroke="var(--orange)" stroke-width="4.5"/>
+        <circle cx="90" cy="75" r="29" fill="none" stroke="var(--purple)" stroke-width="4.5"/>
+      </svg>
+      <h2>Алкоголь и никотин — одна связка</h2>
+      <p>Типичные трекеры считают привычки поодиночке. UnChainy видит связь: после бокала тяга к кальяну или вейпу растёт — коэффициент сцепки показывает, насколько сильно.</p>
+    </section>
+
+    <section class="onbPage">
+      <svg class="onbArt" viewBox="0 0 150 150">
+        <circle cx="75" cy="75" r="68" fill="rgba(255,55,95,.10)"/>
+        <path d="M33 92 L53 78 L64 98 L84 62 L100 72 L117 48" fill="none" stroke="var(--pink)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="64" cy="98" r="5.5" fill="var(--pink)"/>
+      </svg>
+      <h2>Срыв — точка, а не крах</h2>
+      <p>Большинство трекеров обнуляют счётчик после одной ошибки — и это бьёт по мотивации сильнее самого срыва. Здесь срыв остаётся точкой на графике, а не поводом всё бросить.</p>
+    </section>
+
+    <section class="onbPage">
+      <svg class="onbArt" viewBox="0 0 150 150">
+        <circle cx="75" cy="75" r="68" fill="rgba(48,209,88,.12)"/>
+        <circle cx="75" cy="75" r="38" fill="none" stroke="var(--green)" stroke-width="4"/>
+        <path d="M54 75 L65 75 L70 59 L80 91 L86 75 L96 75" fill="none" stroke="var(--green)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h2>Здоровье считает по часам</h2>
+      <p>Пульс, давление, сон, печень — вехи восстановления привязаны к реальному времени с последнего раза, по данным NHS, WHO и CDC. Плюс экономия в рублях каждую неделю.</p>
+    </section>
+
+    <section class="onbPage">
+      <svg class="onbArt" viewBox="0 0 150 150">
+        <circle cx="75" cy="75" r="68" fill="rgba(10,132,255,.12)"/>
+        <rect x="50" y="26" width="54" height="98" rx="12" fill="none" stroke="var(--blue)" stroke-width="4"/>
+        <rect x="63" y="55" width="28" height="28" rx="8" fill="var(--blue)"/>
+        <path d="M77 64v10M72 69h10" stroke="var(--bg)" stroke-width="3.4" stroke-linecap="round"/>
+        <rect x="16" y="34" width="26" height="20" rx="5" fill="none" stroke="var(--blue)" stroke-width="3.5"/>
+        <path d="M29 34V16M22 24l7-8 7 8" fill="none" stroke="var(--blue)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M42 46 Q54 44 62 56" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round"/>
+      </svg>
+      <h2>Никаких аккаунтов и серверов</h2>
+      <p>Всё хранится на телефоне. Ни регистрации, ни отправки данных куда-либо.</p>
+      <div class="onbInstall">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M8 8l4-4 4 4"/><path d="M5 14v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+        <div class="t">Открой страницу в <b>Safari</b> или <b>Chrome</b>, нажми «Поделиться» и выбери <b>«На экран „Домой“»</b> — заработает как обычное приложение.</div>
+      </div>
+    </section>
+
+  </div>
+  <div class="onbDots" id="onbDots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+  <div class="onbFoot"><button class="btn primary" id="onbNext">Далее</button></div>
+</div>
+
+<div class="scrim" id="cfScrim" style="z-index:130"><div class="sheet">
+  <div class="sh-body" style="text-align:center;padding:26px 22px 20px">
+    <div style="font-size:18px;font-weight:700;letter-spacing:-.3px;line-height:1.35" id="cfMsg">—</div>
+  </div>
+  <div class="sh-foot" style="display:flex;gap:10px">
+    <button class="btn dim" id="cfNo" style="flex:1">Отмена</button>
+    <button class="btn primary" id="cfYes" style="flex:1">Подтвердить</button>
+  </div>
+</div></div>
+<button class="demobadge" id="demoBadge">ДЕМО · выйти ✕</button>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const KIND={
+  alcohol:{ic:"🍷",nm:"Алкоголь",u:"порц",uf:"порций",col:"var(--alc)",tip:"1 порция ≈ бокал вина / 0,5 пива / 40 мл крепкого — условная мера, чтобы сравнивать дни. Стакан воды между порциями режет и тягу, и похмелье."},
+  hookah:{ic:"💨",nm:"Кальян",u:"сес",uf:"сессий",col:"var(--hookah)",tip:"Сессия = одна забитая чаша. За неё вдыхаешь больше дыма и СО, чем за сигарету — короче сессия, легче организму."},
+  vape:{ic:"🔋",nm:"Вейп",u:"сес",uf:"сессий",col:"var(--vape)",tip:"Сессия = один подход к устройству, не отдельная затяжка. Считать подходы честнее и проще, чем ловить каждую тягу."}
+};
+const SPENDHINT={
+  alcohol:"Цена бутылки / счёта. Оставь пустым, если не считаешь.",
+  hookah:"Дома точную цену не прикинуть — угли и табак идут на много сессий. Впиши примерную или оставь пустым.",
+  vape:"Цена жижи / картриджа за подход. Оставь пустым, если не считаешь."
+};
+const TRIGGERS=["компания","скука","стресс","после алкоголя","голоден (H)","злюсь (A)","одиноко (L)","устал (T)","руки/рот","за компом"];
+const HALTGLOSS="H — голоден, A — злишься, L — одиноко, T — устал: базовые состояния, которые маскируются под тягу. «Руки/рот» — привычка занять руки и рот, а не химия. «За компом» — триггер рабочего места и экрана.";
+const TIPS=[
+  "Тяга — волна: 20 минут, и пик проходит сам.",
+  "Стакан воды — недооценённый гаситель тяги.",
+  "Не держи под рукой то, что бросаешь. Лень сыграет за тебя.",
+  "Один срыв — точка на графике, а не повод обнулять всё.",
+  "Занять руки и рот: жвачка, семечки, вода — половина дела.",
+  "Считаешь — значит уже управляешь.",
+  "Меньше сегодня, чем вчера — это уже победа."
+];
+const QUOTES=[
+  {q:"Тяга — это волна, а не команда.",a:"Urge Surfing"},
+  {q:"Ни одной затяжки. Ноль проще, чем «сколько сегодня можно».",a:"NOPE · Not One Puff Ever"},
+  {q:"Не навсегда. Только сегодня.",a:"One Day at a Time"},
+  {q:"Один срыв — точка на графике, а не стёртый прогресс.",a:"против AVE"},
+  {q:"Проще не держать вейп на столе, чем весь день ему сопротивляться.",a:"среда > сила воли"},
+  {q:"Каждая пережитая волна — доказательство: «я могу».",a:"Self-Efficacy"}
+];
+const SURF=["Ты не обязан ничего делать с этим чувством. Просто наблюдай.","Тяга — это <b>волна</b>. Она уже начала спадать.","Каждая пережитая волна ослабляет связь «триггер → действие».","Заметь, где это в теле. Отметь без оценки.","Пик проходит за 20 минут. Ты уже внутри этих 20.","Вдох на 4, выдох на 6. Круг задаёт ритм.","Ничего не сломается, если подождать ещё минуту."];
+
+const KATS=[["all","Всё"],["crave","Тяга"],["relapse","Срывы"],["couple","Сцепка"],["subst","Замещение"],["prac","Практика"],["phil","Философия"]];
+const KCOL={crave:"var(--teal)",relapse:"var(--pink)",couple:"var(--orange)",subst:"var(--purple)",prac:"var(--blue)",phil:"var(--green)"};
+const KLABEL={crave:"Тяга",relapse:"Срывы",couple:"Сцепка",subst:"Замещение",prac:"Практика",phil:"Философия"};
+const KNOW=[
+ {c:"crave",t:"Волна тяги",o:"Urge Surfing",p:["Тяга не приказ, а <b>волна</b>: поднимается, пикует и спадает за 20–30 минут — если её не подкармливать вниманием.","Не борись (борьба усиливает), а наблюдай со стороны: где она в теле, какая на ощупь. Пронаблюдал волну до конца — <b>ослабил связь «триггер → действие»</b>.","Технику придумал психолог Алан Марлатт. Каждый заход — тренировка: дальше волны ниже."]},
+ {c:"crave",t:"Правило HALT",o:"Hungry · Angry · Lonely · Tired",p:["Перед тем как потянуться — чек: я голоден? злюсь? одинок? устал?","Часто это <b>не тяга к никотину, а базовая потребность в маске</b>. Поешь, позвони, поспи — и «тяга» растворяется."]},
+ {c:"crave",t:"Отложи на 20 минут",o:"The 20-Minute Rule",p:["Между позывом и действием — таймер на 20 минут. Почти всегда за это время пик проходит сам.","Ты не «отказываешь себе навсегда» (невыносимо), ты просто <b>откладываешь на 20 минут</b> (легко). Продлевать обычно не приходится."]},
+ {c:"relapse",t:"Эффект «какого чёрта»",o:"What-the-Hell Effect",p:["Один промах → «день всё равно испорчен, гулять так гулять» → из затяжки вырастает пачка, из бокала — запой.","Это ловушка <b>«всё или ничего»</b>. Реальность: одна затяжка стоит одну затяжку. Не умножай её на вину."]},
+ {c:"relapse",t:"Срыв — это не крах",o:"Abstinence Violation Effect",p:["Мозг раздувает промах до приговора личности: «я безвольный». Это <b>искажение</b>, не факт о тебе.","Именно AVE, а не сама тяга — главная причина долгих срывов. Противоядие: считать тренд, а не «дней без единого промаха»."]},
+ {c:"relapse",t:"Стрик, который нельзя обнулить",o:"",p:["Обнулённый в ноль счётчик бьёт по мотивации сильнее самого срыва — за ним прячется стыд.","Честнее смотреть на <b>объём и самочувствие</b>, чем на гордый ноль. Сплошная линия с редкими точками правдивее."]},
+ {c:"couple",t:"Почему после бокала тянет курить",o:"Alcohol–Nicotine Coupling",p:["Не совпадение. Алкоголь <b>снимает тормоза коры</b> и будит вшитый годами рефлекс тяги к никотину.","Обратно тоже: никотин сглаживает седацию алкоголя, и ты пьёшь больше. Петля, где каждое подкармливает другое."]},
+ {c:"couple",t:"Один узел на двоих",o:"r ≈ 0.68",p:["Риск никотиновой и алкогольной зависимости связан коэффициентом ~<b>0.68</b> — общие гены дофаминовой системы.","Ты не «слабый на двух фронтах». Это <b>одна биология</b> с двумя выходами."]},
+ {c:"couple",t:"Бей по обоим сразу",o:"Concurrent Cessation",p:["Страх «не потяну два разом» звучит логично, но данные против: <b>одновременный контроль повышает шанс удержать трезвость на 25%</b>.","Раздельно мозг просто переключается с одного на другое."]},
+ {c:"subst",t:"Замещение зависимостей",o:"Substitution Addiction",p:["Подавил одно — мозг ищет быструю награду в другом: алкоголь, еда, гейминг. Дефицит дофамина реален.","<b>Заранее выбери здоровую замену</b> (спорт, прогулка, дыхание) и подставляй в момент, когда потянуло на суррогат."]},
+ {c:"subst",t:"Дофаминовый провал первой недели",o:"",p:["Первые 7 дней мозг в минусе: ангедония, апатия, «ничего не радует». Это <b>не депрессия навсегда</b>, а перестройка рецепторов.","К 2–4 неделям пойдёт свой дофамин, к 2–3 месяцам чувствительность возвращается к норме."]},
+ {c:"subst",t:"Связка удовольствия",o:"Temptation Bundling",p:["Свяжи полезное-скучное с приятным: подкаст — <b>только</b> на прогулке, сериал — только на дорожке.","Мозг получает награду и перестаёт саботировать новую привычку."]},
+ {c:"prac",t:"План «если — то»",o:"Implementation Intentions",p:["Не «постараюсь меньше», а <b>«если предложат кальян — беру мятную жвачку»</b>.","Готовый сценарий срабатывает автоматически — в момент триггера не нужно тратить волю на решение."]},
+ {c:"prac",t:"Убери триггер, а не сопротивляйся",o:"",p:["Сила воли — расходуемый за день ресурс. Проще <b>не держать вейп на виду</b>, чем весь день ему сопротивляться.","Дизайн среды бьёт самоконтроль. Пусть лень работает на тебя."]},
+ {c:"prac",t:"Занять руки и рот",o:"",p:["Половина привычки — сенсомоторный паттерн <b>«рука-рот»</b>, а не химия.","Зубочистка, семечки, вода, дыхание — глушат именно жест. Разделяешь привычку и зависимость."]},
+ {c:"phil",t:"Ни одной затяжки",o:"NOPE · Not One Puff Ever",p:["«Одна не считается» — самая дорогая ложь, с неё начинается почти каждый срыв.","<b>Ноль решений проще одного</b>: не надо каждый раз торговаться с собой «сколько сегодня можно»."]},
+ {c:"phil",t:"Один день за раз",o:"One Day at a Time",p:["«Бросить навсегда» — неподъёмный горизонт. Задача только на сегодня.","Завтра станет своим «сегодня». <b>Горизонт в один день</b> делает невозможное посильным."]},
+ {c:"phil",t:"Вера в свои силы копится",o:"Self-Efficacy",p:["Каждая пережитая волна — доказательство мозгу: «я справляюсь».","<b>Замечай и засчитывай</b> даже маленькие удержания — это топливо."]}
+];
+const HEALTH={
+ nic:{title:"без никотина",list:[
+   {m:20,t:"Пульс и давление к норме",d:"Через 20 минут сосуды перестают сужаться от никотина, пульс и давление возвращаются к норме. (NHS, WHO)"},
+   {m:480,t:"Кислород в крови нормализуется",d:"К 8 часам уровень никотина в крови падает больше чем вдвое, кислород восстанавливается."},
+   {m:720,t:"Угарный газ упал до нормы",d:"К 12 часам уровень CO в крови нормализуется — сердцу и мозгу легче получать кислород. (CDC, WHO)"},
+   {m:1440,t:"Сутки чисто — давление в норме",d:"К концу первого дня организм выводит избыток CO, давление снижается, риск для сердца начинает падать."},
+   {m:2880,t:"Никотин выведен, вкус и запах вернулись",d:"К 48 часам никотин полностью покидает тело, нервные окончания восстанавливаются — еда снова пахнет."},
+   {m:4320,t:"Дышать заметно легче",d:"К 72 часам бронхи расслабляются, одышка спадает, энергии больше. (NHS)"},
+   {m:20160,t:"Кровообращение улучшилось",d:"За 2–12 недель улучшается циркуляция крови — ходьба и нагрузка даются проще. (WHO)"},
+   {m:43200,t:"Лёгкие чистятся, меньше кашля",d:"К 1 месяцу реснички в лёгких восстанавливаются и выводят слизь — кашель и одышка отступают."},
+   {m:129600,t:"Функция лёгких выросла до 10%",d:"К 3 месяцам функция лёгких увеличивается — по данным NHS/WHO, в среднем до 10%. Выносливость растёт."},
+   {m:525600,t:"Риск ИБС снижен вдвое",d:"Через год без никотина риск ишемической болезни сердца примерно вдвое ниже, чем у курящего. (CDC, WHO)"}
+ ]},
+ alc:{title:"без алкоголя",list:[
+   {m:1440,t:"Меньше обезвоживания",d:"За сутки алкоголь полностью покидает тело, водный баланс восстанавливается — меньше головной боли."},
+   {m:4320,t:"Голова яснее, тревога спадает",d:"К 72 часам уходит остаточная «алкогольная тревога», концентрация возвращается."},
+   {m:10080,t:"Сон и энергия восстановились",d:"За неделю нормализуются фазы сна (REM и глубокий), утром больше энергии. При лёгком повреждении печень за 7 дней сбрасывает часть жира. (UNSW)"},
+   {m:30240,t:"Давление и кожа лучше",d:"К 3 неделям снижается артериальное давление, кожа выглядит свежее, уходят отёки."},
+   {m:43200,t:"Печень сбрасывает жир",d:"К месяцу снижается жир и воспаление в печени, инсулинорезистентность падает; при лёгком поражении печень восстанавливается за 4–8 недель."},
+   {m:129600,t:"Иммунитет и ясность",d:"К 3 месяцам крепнет иммунитет, острее фокус, печень значительно продвинулась в восстановлении."},
+   {m:262800,t:"Максимум восстановления печени",d:"К полугоду печень достигает основного восстановления (при отсутствии тяжёлого поражения)."},
+   {m:525600,t:"Годовой рубеж",d:"Через год заметно снижается риск болезней печени, сердца и ряда видов рака."}
+ ]},
+ both:{title:"чистой связки",list:[
+   {m:10080,t:"Дофаминовая система дала ростки",d:"За неделю без обоих веществ мозг начинает вырабатывать свой дофамин — первые проблески удовольствия от простого."},
+   {m:43200,t:"Эмоциональная стабильность",d:"К месяцу спадает раздражительность и качели настроения — рецепторы адаптируются к жизни без стимуляции."},
+   {m:129600,t:"Никотиновые рецепторы к норме",d:"К 3 месяцам плотность nAChR-рецепторов возвращается к норме. Острая тяга почти уходит."},
+   {m:262800,t:"Переносчики дофамина восстановлены",d:"К полугоду плотность DAT в полосатом теле нормализуется — система вознаграждения работает сама."},
+   {m:525600,t:"Когнитивные функции восстановлены",d:"К году внимание, память и самоконтроль возвращаются к полной норме."}
+ ]}
+};
+const SRC="Тайминги сверены с NHS, WHO, CDC и обзорами по отказу от алкоголя (UNSW, PMC). Образовательный характер; сроки усреднённые и индивидуальны.";
+
+let state={entries:[],limits:{alcohol:1,hookah:1,vape:2},prices:{},baseline:0,waves:0,theme:"auto",onbSeen:false,frzUsedAt:0};
+let pending={type:null,amount:1,trig:new Set(),date:null,frozen:false};
+let surfT=null,lineT=null,brT=null,left=1200,range="week",hTab="nic",kcat="all";
+let histMode="cal",calCursor=new Date();
+
+async function load(){
+  try{if(window.storage&&window.storage.get){const r=await window.storage.get("state");if(r&&r.value){state=Object.assign(state,JSON.parse(r.value));return;}}}catch(e){}
+  try{const v=localStorage.getItem("kurs_state");if(v)state=Object.assign(state,JSON.parse(v));}catch(e){}
+}
+async function save(){
+  if(demo)return;
+  let ok=false;
+  try{if(window.storage&&window.storage.set){await window.storage.set("state",JSON.stringify(state));ok=true;}}catch(e){}
+  try{localStorage.setItem("kurs_state",JSON.stringify(state));ok=true;}catch(e){}
+  if(!ok)toast("Не удалось сохранить");
+}
+
+const now=()=>Date.now();
+const dayStart=d=>{const x=new Date(d);x.setHours(0,0,0,0);return x.getTime();};
+const weekStart=()=>{const d=new Date();const wd=(d.getDay()+6)%7;d.setDate(d.getDate()-wd);d.setHours(0,0,0,0);return d.getTime();};
+const inRange=(t,a,b)=>state.entries.filter(e=>e.type===t&&e.ts>=a&&e.ts<b).reduce((s,e)=>s+e.amount,0);
+const daySum=t=>inRange(t,dayStart(now()),dayStart(now())+864e5);
+const weekSum=t=>inRange(t,weekStart(),now()+1);
+const spentRange=(a,b)=>state.entries.filter(e=>e.ts>=a&&e.ts<b).reduce((s,e)=>s+(e.spend||0),0);
+const fmt=n=>Number.isInteger(n)?n:n.toFixed(1);
+function lastOf(types){const e=state.entries.filter(x=>types.includes(x.type)&&!x.frozen).sort((a,b)=>b.ts-a.ts);return e.length?e[0].ts:null;}
+function humanShort(ms){const m=Math.floor(ms/6e4);if(m<60)return[m,"мин"];const h=Math.floor(m/60);if(h<48)return[h,"ч"];return[Math.floor(h/24),"дн"];}
+const FRZ_MS=14*864e5;
+const frzReady=()=>now()-(state.frzUsedAt||0)>=FRZ_MS;
+const frzLeftDays=()=>Math.max(1,Math.ceil((FRZ_MS-(now()-(state.frzUsedAt||0)))/864e5));
+
+function render(){renderHome();renderStats();renderHealth();renderCal();}
+
+function renderHome(){
+  $("#homeDate").textContent=new Date().toLocaleDateString("ru-RU",{weekday:"long",day:"numeric",month:"long"});
+  $("#tipText").textContent=TIPS[Math.floor(dayStart(now())/864e5)%TIPS.length];
+  $("#hAlc").textContent=fmt(daySum("alcohol"));$("#hHookah").textContent=fmt(daySum("hookah"));$("#hVape").textContent=fmt(daySum("vape"));
+  $("#hwAlc").textContent=fmt(weekSum("alcohol"));$("#hwHookah").textContent=fmt(weekSum("hookah"));$("#hwVape").textContent=fmt(weekSum("vape"));
+}
+
+function renderStats(){
+  const la=lastOf(["alcohol"]),ln=lastOf(["hookah","vape"]);
+  const cf=(la===null&&ln===null)?null:Math.max(la??0,ln??0);
+  const cms=cf===null?0:now()-cf;
+  const goals=HEALTH.both.list.map(x=>x.m);
+  const nextG=goals.find(g=>g>cms/6e4);
+  const curBase=[0,...goals].reverse().find(g=>g<=cms/6e4)||0;
+  const C=527.8;let pct=0;
+  if(cf!==null&&nextG)pct=(cms/6e4-curBase)/(nextG-curBase);else if(cf!==null)pct=1;
+  $("#ringFill").style.strokeDashoffset=C-C*Math.max(0,Math.min(1,pct));
+  const[rv,ru]=cf===null?[0,""]:humanShort(cms);
+  $("#ringBig").textContent=cf===null?"0":rv;
+  $("#ringLbl").textContent=cf===null?"начни отсчёт":(ru==="мин"?"чистых минут":ru==="ч"?"чистых часов":"чистых дней");
+  if(cf===null){$("#ringGoal").textContent="—";$("#ringCap").textContent="Кольцо считает время без алкоголя и никотина сразу. Пока записей нет — чистый старт.";}
+  else if(nextG){const gm=HEALTH.both.list.find(x=>x.m===nextG),gh=nextG<1440?Math.round(nextG/60)+" ч":Math.round(nextG/1440)+" дн";
+    $("#ringGoal").textContent="цель · "+gh;$("#ringCap").textContent="Дальше: "+gm.t.toLowerCase()+".";}
+  else{$("#ringGoal").textContent="всё пройдено ✦";$("#ringCap").textContent="Ты прошёл все вехи связки.";}
+
+  $("#sAlc").innerHTML=fmt(weekSum("alcohol"))+"<small> порц</small>";
+  $("#sNic").innerHTML=fmt(weekSum("hookah")+weekSum("vape"))+"<small> сес</small>";
+
+  const sw=spentRange(weekStart(),now()+1);
+  $("#spentW").innerHTML=Math.round(sw)+"<small> ₽</small>";
+  if(state.baseline>0){const saved=Math.max(0,state.baseline-sw);$("#savedW").innerHTML=Math.round(saved)+"<small> ₽</small>";}
+  else $("#savedW").textContent="—";
+
+  renderCouple();renderBars();renderLimits();renderSea();
+  const q=QUOTES[Math.floor(dayStart(now())/864e5)%QUOTES.length];
+  $("#qText").textContent="«"+q.q+"»";$("#qAuth").textContent=q.a;
+  $("#wReset").textContent="сброс через "+Math.ceil((weekStart()+7*864e5-now())/864e5)+" дн";
+}
+
+function renderSea(){
+  const w=state.waves||0;
+  $("#waveCnt").innerHTML=w+"<small> волн пройдено</small>";
+  let st;
+  if(w===0)st="Штиль перед выходом. Волны придут — и ты научишься их проходить.";
+  else if(w<8)st="Шторм. Первые волны самые высокие. Каждая пройденная — тише следующей.";
+  else if(w<20)st="Стихает. Волны идут положе — ты уже знаешь, что они спадают.";
+  else if(w<30)st="Почти плато. Лёгкая рябь вместо шторма — так выглядит опыт.";
+  else st="Спокойное море. Едва заметные пульсации — волны ты теперь просто гасишь.";
+  $("#waveState").textContent=st;
+  const reduced=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const W=350,cols=["#0a84ff","#40c8e0","#5ac8fa","#64d2ff","#8fd8ff"];
+  // 1 волна = 1 линия, лимит 15; при 0 — заглушка из трёх тихих
+  let amp0,dur0,L;
+  if(w===0){amp0=6;dur0=20;L=3;}
+  else{
+    amp0=Math.max(34*Math.pow(.874,w-1),.5);
+    dur0=Math.min(3.5*Math.pow(1.136,w-1),90);
+    L=Math.min(w,15);
+  }
+  // дыхание: видно ~5 одновременно, остальные асинхронно проявляются и гаснут
+  const f=Math.min(1,5/L), T=12+Math.min(w,30)*.35;
+  let fade="";
+  if(f<1)fade='<style>@keyframes seaFade{0%{opacity:0}'+(f*22).toFixed(1)+'%{opacity:var(--op,.5)}'+(f*78).toFixed(1)+'%{opacity:var(--op,.5)}'+(f*100).toFixed(1)+'%{opacity:0}100%{opacity:0}}</style>';
+  const m=Math.min(amp0+8,46), y0=m, y1=120-m;
+  let out=fade;
+  for(let i=0;i<L;i++){
+    const a=Math.max(amp0*(1-.03*i)*(.8+.4*(((w*7+i*13)%10)/10)),.35);
+    const per=140+w*4+i*18;
+    const jit=.8+.45*(((w*11+i*17)%10)/10);
+    const dur=dur0*(1+.06*i)*jit;
+    const ph=i*2.4+w*.7;
+    const dlDrift=(dur*((i*37%100)/100)).toFixed(1);
+    const dlFade=(T*((i*.618)%1)).toFixed(1);
+    const yb=L===1?60:y0+i*(y1-y0)/(L-1);
+    let d="M0 "+(yb+a*Math.sin(ph)).toFixed(2);
+    const end=W+per;
+    for(let x=4;x<=end;x+=4){d+=" L"+x+" "+(yb+a*Math.sin(x/per*2*Math.PI+ph)).toFixed(2);}
+    const op=Math.max(.55-.028*i,.18).toFixed(2);
+    let anim="animation:waveShift "+dur.toFixed(1)+"s linear -"+dlDrift+"s infinite";
+    if(f<1)anim+=",seaFade "+T.toFixed(1)+"s ease-in-out -"+dlFade+"s infinite";
+    const st2=reduced?"":"--sh:-"+per.toFixed(1)+"px;--op:"+op+";"+anim;
+    out+='<path class="seawave" d="'+d+'" fill="none" stroke="'+cols[i%cols.length]+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="'+op+'" style="'+st2+'"/>';
+  }
+  $("#seawaves").innerHTML=out;
+}
+
+function renderCouple(){
+  const base=dayStart(now());let wet=[],dry=[];
+  for(let i=0;i<14;i++){const s=base-i*864e5,e=s+864e5;const a=inRange("alcohol",s,e),n=inRange("hookah",s,e)+inRange("vape",s,e);(a>0?wet:dry).push(n);}
+  const avg=x=>x.length?x.reduce((p,c)=>p+c,0)/x.length:0;const w=avg(wet),d=avg(dry),el=$("#couple");
+  if(wet.length===0||(w===0&&d===0)){$("#sCoef").textContent="—";el.className="insight warn tap";el.innerHTML="Логируй пару дней — покажу закономерности твоих привычек.";return;}
+  if(d===0&&w>0){$("#sCoef").textContent="×∞";el.className="insight warn tap";el.innerHTML="Никотин пока <b>только в дни с алкоголем</b> — стоит присмотреться к сухим вечерам.";return;}
+  const r=d>0?w/d:0;$("#sCoef").textContent="×"+r.toFixed(1);
+  if(r>=1.3){el.className="insight warn tap";el.innerHTML="В дни с алкоголем никотина в <b>"+r.toFixed(1)+"×</b> больше. Похоже, одно тянет другое.";}
+  else{el.className="insight ok tap";el.innerHTML="Связь слабая (<b>×"+r.toFixed(1)+"</b>) — никотин не привязан к выпивке. Работай с ним отдельно.";}
+}
+
+function renderBars(){
+  let buckets=[],labels=[];const b=dayStart(now());
+  if(range==="week"){for(let i=6;i>=0;i--){const s=b-i*864e5,e=s+864e5;buckets.push([inRange("alcohol",s,e),inRange("hookah",s,e)+inRange("vape",s,e)]);labels.push(["вс","пн","вт","ср","чт","пт","сб"][new Date(s).getDay()]);}}
+  else if(range==="month"){const names=["3нед","2нед","1нед","эта"];for(let i=3;i>=0;i--){const e=b-(i*7-1)*864e5+864e5,s=e-7*864e5;buckets.push([inRange("alcohol",s,e),inRange("hookah",s,e)+inRange("vape",s,e)]);}labels=names;}
+  else{const n2=new Date();for(let i=11;i>=0;i--){const dt=new Date(n2.getFullYear(),n2.getMonth()-i,1),s=dt.getTime(),e=new Date(n2.getFullYear(),n2.getMonth()-i+1,1).getTime();buckets.push([inRange("alcohol",s,e),inRange("hookah",s,e)+inRange("vape",s,e)]);labels.push(["янв","фев","мар","апр","май","июн","июл","авг","сен","окт","ноя","дек"][dt.getMonth()]);}}
+  const W=340,H=180,pb=22,pt=8,pl=4,pr=4,n=buckets.length,max=Math.max(1,...buckets.flat()),slot=(W-pl-pr)/n,bw=Math.min(slot*0.34,16);
+  let g="";for(let k=0;k<=3;k++){const y=pt+k*(H-pt-pb)/3;g+=`<line class="gl" x1="${pl}" y1="${y}" x2="${W-pr}" y2="${y}"/>`;}
+  let bars="";buckets.forEach((v,i)=>{const cx=pl+slot*i+slot/2,hA=v[0]/max*(H-pt-pb),hN=v[1]/max*(H-pt-pb);
+    bars+=`<rect x="${cx-bw-1}" y="${H-pb-hA}" width="${bw}" height="${Math.max(0,hA)}" rx="3" fill="var(--alc)"/>`;
+    bars+=`<rect x="${cx+1}" y="${H-pb-hN}" width="${bw}" height="${Math.max(0,hN)}" rx="3" fill="var(--nic)"/>`;
+    bars+=`<text class="blbl" x="${cx}" y="${H-7}" text-anchor="middle">${labels[i]}</text>`;});
+  $("#bars").innerHTML=g+bars;
+}
+
+function renderLimits(){
+  const box=$("#limits");box.innerHTML="";
+  ["alcohol","hookah","vape"].forEach(t=>{
+    const used=weekSum(t),lim=state.limits[t]||0,pct=lim>0?Math.min(100,used/lim*100):(used>0?100:0);
+    const over=lim>0&&used>lim,near=!over&&lim>0&&used/lim>=.75,col=over?"var(--pink)":near?"var(--orange)":"var(--green)";
+    const msg=lim===0?"Лимит не задан — поставь цель в ⚙.":over?"Превышено на "+fmt(used-lim)+" "+KIND[t].u+". Не крах — данные.":near?"Осталось "+fmt(lim-used)+" "+KIND[t].u+". Придержи темп.":"В пределах цели, запас "+fmt(lim-used)+" "+KIND[t].u+".";
+    const el=document.createElement("div");el.className="limrow";
+    el.innerHTML=`<div class="lt"><span class="n">${KIND[t].ic} ${KIND[t].nm}</span><span class="c"><b>${fmt(used)}</b> / ${lim||"—"} ${KIND[t].u}</span></div><div class="track"><i style="width:${pct}%;background:${col}"></i></div><div class="c" style="font-size:12px;color:${over?"var(--pink)":"var(--mut)"};margin-top:6px">${msg}</div>`;
+    box.appendChild(el);
+  });
+}
+
+/* CALENDAR — только месяц, живёт внутри «Истории» */
+function renderCal(){
+  const dow=["пн","вт","ср","чт","пт","сб","вс"];
+  $("#calDow").innerHTML=dow.map(d=>`<div class="dow">${d}</div>`).join("");
+  const grid=$("#calGrid");grid.innerHTML="";
+  let days=[];const today=dayStart(now());
+  const c=new Date(calCursor.getFullYear(),calCursor.getMonth(),1);
+  $("#calLbl").textContent=c.toLocaleDateString("ru-RU",{month:"long",year:"numeric"});
+  const off=(c.getDay()+6)%7;const start=c.getTime()-off*864e5;
+  for(let i=0;i<42;i++){const ts=start+i*864e5;days.push({ts,other:new Date(ts).getMonth()!==c.getMonth()});}
+  while(days.length>35&&days.slice(35).every(d=>d.other))days=days.slice(0,35);
+  days.forEach(d=>{
+    const a=inRange("alcohol",d.ts,d.ts+864e5),h=inRange("hookah",d.ts,d.ts+864e5),v=inRange("vape",d.ts,d.ts+864e5);
+    let dots="";if(a>0)dots+='<i style="background:var(--alc)"></i>';if(h>0)dots+='<i style="background:var(--hookah)"></i>';if(v>0)dots+='<i style="background:var(--vape)"></i>';
+    const cell=document.createElement("div");
+    cell.className="daycell"+(d.other?" other":"")+(d.ts===today?" today":"");
+    cell.innerHTML=`<div class="dnum">${new Date(d.ts).getDate()}</div><div class="dots">${dots}</div>`;
+    cell.onclick=()=>openDay(d.ts);grid.appendChild(cell);
+  });
+}
+let dayCursor=null;
+function openDay(ts){dayCursor=ts;renderDayList();
+  $("#dayTitle").textContent=new Date(ts).toLocaleDateString("ru-RU",{weekday:"long",day:"numeric",month:"long"});
+  $("#dayScrim").classList.add("on");}
+function renderDayList(){
+  const list=$("#dayList");list.innerHTML="";
+  const ents=state.entries.filter(e=>e.ts>=dayCursor&&e.ts<dayCursor+864e5).sort((a,b)=>a.ts-b.ts);
+  if(!ents.length){list.innerHTML='<div style="text-align:center;color:var(--mut);font-size:14px;padding:24px 0">Записей нет. Выбери ниже, что добавить на этот день.</div>';return;}
+  ents.forEach(e=>{
+    const row=document.createElement("div");row.className="entrow";
+    const t=new Date(e.ts).toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"});
+    row.innerHTML=`<div class="ei e-${e.type}">${KIND[e.type].ic}</div>
+      <div class="ed"><div class="en">${KIND[e.type].nm}</div><div class="em">${t}${e.frozen?" · 🧊 заморожено":""}${e.spend?" · "+e.spend+" ₽":""}${e.note?" · "+e.note:""}</div></div>
+      <div class="mini"><button data-d="-">−</button><span class="mv num">${e.amount}</span><button data-d="+">+</button></div>
+      <button class="delx">✕</button>`;
+    row.querySelector('[data-d="-"]').onclick=async()=>{if(noDemo())return;e.amount=Math.max(1,e.amount-1);await save();renderDayList();render();};
+    row.querySelector('[data-d="+"]').onclick=async()=>{if(noDemo())return;e.amount++;await save();renderDayList();render();};
+    row.querySelector('.delx').onclick=async()=>{if(noDemo())return;state.entries=state.entries.filter(x=>x.id!==e.id);await save();renderDayList();render();toast("Удалено");};
+    list.appendChild(row);
+  });
+}
+$$("#dayScrim .addtype").forEach(b=>b.onclick=()=>{$("#dayScrim").classList.remove("on");openLog(b.dataset.add,dayCursor);});
+
+function renderHealth(){
+  const setC=(id,last)=>{const el=$(id);if(last===null){el.innerHTML="—";return;}const[v,u]=humanShort(now()-last);el.innerHTML=v+"<small> "+u+"</small>";};
+  const la=lastOf(["alcohol"]),ln=lastOf(["hookah","vape"]);
+  setC("#cAlc",la);setC("#cNic",ln);setC("#cBoth",(la===null&&ln===null)?null:Math.max(la??0,ln??0));
+  let clean=hTab==="nic"?ln:hTab==="alc"?la:((la===null&&ln===null)?null:Math.max(la??0,ln??0));
+  const mins=clean===null?Infinity:(now()-clean)/6e4;
+  const box=$("#mstones");box.innerHTML="";
+  HEALTH[hTab].list.forEach(m=>{
+    const done=mins>=m.m,lab=m.m<60?m.m+" мин":m.m<1440?Math.round(m.m/60)+" ч":Math.round(m.m/1440)+" дн";
+    const el=document.createElement("div");el.className="mstone"+(done?" done":"");
+    el.innerHTML=`<div class="dot">${done?"✓":""}</div><div style="flex:1"><div class="when">${lab} · ${HEALTH[hTab].title}</div><div class="txt">${m.t}</div></div><div class="chev">›</div>`;
+    el.onclick=()=>{$("#hTitle").textContent=m.t;$("#hBody").innerHTML=`<div class="tag" style="color:${done?"var(--green)":"var(--mut)"}">${lab} · ${done?"пройдено":"впереди"}</div><p style="margin-top:14px">${m.d}</p>`;$("#hScrim").classList.add("on");};
+    box.appendChild(el);
+  });
+  $("#srcNote").textContent=SRC;
+}
+
+function renderKat(){const bar=$("#katbar");bar.innerHTML="";KATS.forEach(([id,nm])=>{const b=document.createElement("button");b.textContent=nm;if(id===kcat)b.className="on";b.onclick=()=>{kcat=id;renderKat();renderKnow();};bar.appendChild(b);});}
+function renderKnow(){const box=$("#klist");box.innerHTML="";KNOW.filter(k=>kcat==="all"||k.c===kcat).forEach(k=>{const el=document.createElement("div");el.className="kcard";el.innerHTML=`<div class="tag" style="color:${KCOL[k.c]}">${KLABEL[k.c]}</div><h3>${k.t} ${k.o?`<span class="orig" style="color:${KCOL[k.c]}">(${k.o})</span>`:""}</h3><div class="prev">${k.p[0].replace(/<\/?b>/g,"")}</div>`;el.onclick=()=>{$("#kTitle").textContent=k.t;$("#kBody").innerHTML=`<div class="tag" style="color:${KCOL[k.c]}">${KLABEL[k.c]}</div>${k.o?`<div class="orig">${k.o}</div>`:'<div style="height:8px"></div>'}${k.p.map(x=>`<p>${x}</p>`).join("")}`;$("#kScrim").classList.add("on");};box.appendChild(el);});}
+
+/* LOG */
+function buildTrigChips(){const cw=$("#trigChips");cw.innerHTML="";
+  TRIGGERS.forEach(t=>{const c=document.createElement("button");c.className="chip";c.textContent=t;
+    if(pending.trig.has(t))c.classList.add("on");
+    c.onclick=()=>{if(pending.trig.has(t)){pending.trig.delete(t);c.classList.remove("on");}else{pending.trig.add(t);c.classList.add("on");}};cw.appendChild(c);});}
+function setLogType(t){
+  pending.type=t;const k=KIND[t];
+  $("#logTip").textContent=k.tip;
+  $("#amtLbl").textContent="Сколько, "+k.uf;
+  $("#spendHint").textContent=SPENDHINT[t];
+  $("#logSheet").style.setProperty("--acc",k.col);
+  $$("#typeSeg button").forEach(b=>b.classList.toggle("on",b.dataset.t===t));
+}
+function openLog(type,dateTs){
+  if(noDemo())return;
+  pending={type,amount:1,trig:new Set(),date:dateTs||null};
+  $("#logTitle").textContent=dateTs?"Запись · "+new Date(dateTs).toLocaleDateString("ru-RU",{day:"numeric",month:"short"}):"Новая запись";
+  $("#mVal").textContent="1";$("#noteInp").value="";$("#spendInp").value="";
+  buildTrigChips();setLogType(type);updFrz();
+  $("#logScrim").classList.add("on");
+}
+$$("#typeSeg button").forEach(b=>b.onclick=()=>setLogType(b.dataset.t));
+$("#haltInfo").onclick=()=>info(HALTGLOSS);
+function updFrz(){const c=$("#frzChip"),hh=$("#frzHint");c.classList.toggle("on",pending.frozen);
+  if(frzReady()){c.disabled=false;hh.textContent=pending.frozen?"Запись попадёт в календарь и статистику, но счётчики «без …» не обнулятся.":"В копилке 1 заморозка. Новая копится 2 недели после использования.";}
+  else{pending.frozen=false;c.classList.remove("on");c.disabled=true;hh.textContent="Восстановится через "+frzLeftDays()+" дн — не чаще раза в 2 недели.";}}
+$("#frzChip").onclick=()=>{if(!frzReady())return;pending.frozen=!pending.frozen;updFrz();};
+$("#frzInfo").onclick=()=>info("Заморозка — страховка от эффекта «какого чёрта»: единичный срыв записывается честно, но не сбрасывает счётчики чистого времени. Максимум одна в копилке, восстанавливается 2 недели.");
+$("#mMinus").onclick=()=>{pending.amount=Math.max(1,pending.amount-1);$("#mVal").textContent=pending.amount;};
+$("#mPlus").onclick=()=>{pending.amount++;$("#mVal").textContent=pending.amount;};
+$("#logSave").onclick=async()=>{
+  let ts=now();if(pending.date){const d=new Date(pending.date);d.setHours(12,0,0,0);ts=d.getTime();}
+  state.entries.push({id:now()+"_"+Math.random(),type:pending.type,amount:pending.amount,ts,spend:+$("#spendInp").value||0,trig:[...pending.trig],note:$("#noteInp").value.trim(),frozen:!!pending.frozen});
+  if(pending.frozen)state.frzUsedAt=now();
+  await save();$("#logScrim").classList.remove("on");render();toast(pending.frozen?"Записано · стрик заморожен 🧊":"Записано");};
+$$(".bigbtn").forEach(b=>b.onclick=()=>openLog(b.dataset.log));
+
+/* SURF */
+function openSurf(){left=1200;$("#surfTime").textContent="20:00";$("#surfScrim").classList.add("on");
+  let li=0;$("#sLine").innerHTML=SURF[0];lineT=setInterval(()=>{li=(li+1)%SURF.length;$("#sLine").innerHTML=SURF[li];},9000);
+  let p=0;const L=["вдох…","задержка","выдох…","задержка"];$("#bLabel").textContent=L[0];brT=setInterval(()=>{p=(p+1)%4;$("#bLabel").textContent=L[p];},2250);
+  surfT=setInterval(()=>{left--;if(left<=0){clearInterval(surfT);left=0;$("#sLine").innerHTML="Волна прошла. <b>Ты её пересидел.</b>";}$("#surfTime").textContent=Math.floor(left/60)+":"+String(left%60).padStart(2,"0");},1000);}
+function closeSurf(){clearInterval(surfT);clearInterval(lineT);clearInterval(brT);$("#surfScrim").classList.remove("on");}
+async function addWave(){
+  if(noDemo())return;state.waves=(state.waves||0)+1;await save();renderSea();}
+$("#sosBtn").onclick=openSurf;$("#surfXtop").onclick=closeSurf;
+$("#surfWon").onclick=async()=>{closeSurf();await addWave();toast("Волна пройдена 🌊 всего: "+state.waves);};
+$("#surfGave").onclick=()=>{closeSurf();toast("Ок, без драмы. Отметь, что было.");};
+
+/* SETTINGS */
+function openSet(){$("#limAlc").value=state.limits.alcohol;$("#limHookah").value=state.limits.hookah;$("#limVape").value=state.limits.vape;
+  $("#baseline").value=state.baseline||"";
+  $$("#themeSeg button").forEach(b=>b.classList.toggle("on",b.dataset.th===state.theme));
+  $("#setScrim").classList.add("on");}
+$("#openSet").onclick=openSet;
+$$("#themeSeg button").forEach(b=>b.onclick=()=>{state.theme=b.dataset.th;applyTheme();$$("#themeSeg button").forEach(x=>x.classList.toggle("on",x===b));save();});
+$("#setSave").onclick=async()=>{if(noDemo())return;state.limits={alcohol:+$("#limAlc").value||0,hookah:+$("#limHookah").value||0,vape:+$("#limVape").value||0};state.baseline=+$("#baseline").value||0;await save();$("#setScrim").classList.remove("on");render();toast("Сохранено");};
+$("#applyLast").onclick=async()=>{if(noDemo())return;
+  const map={lastAlc:"alcohol",lastHookah:"hookah",lastVape:"vape"};let added=0;
+  for(const id in map){const v=$("#"+id).value;if(v){const d=new Date(v);d.setHours(12,0,0,0);state.entries.push({id:now()+"_"+Math.random(),type:map[id],amount:1,ts:d.getTime(),spend:0,trig:[],note:"отмечено задним числом"});added++;}}
+  if(added){await save();render();toast("Даты применены");}else toast("Выбери хотя бы одну дату");};
+$("#wipe").onclick=async()=>{if(noDemo())return;if(await askConfirm("Стереть все записи и настройки?","Стереть","var(--pink)")){state={entries:[],limits:{alcohol:1,hookah:1,vape:2},prices:{},baseline:0,waves:0,theme:state.theme,onbSeen:false,frzUsedAt:state.frzUsedAt||0};await save();$("#setScrim").classList.remove("on");render();toast("Чистый лист");}};
+let cfResolve=null;
+function askConfirm(msg,yes,color){return new Promise(res=>{cfResolve=res;
+  $("#cfMsg").textContent=msg;$("#cfYes").textContent=yes||"Подтвердить";
+  $("#cfYes").style.background=color||"var(--blue)";$("#cfScrim").classList.add("on");});}
+$("#cfYes").onclick=()=>{$("#cfScrim").classList.remove("on");if(cfResolve){cfResolve(true);cfResolve=null;}};
+$("#cfNo").onclick=()=>{$("#cfScrim").classList.remove("on");if(cfResolve){cfResolve(false);cfResolve=null;}};
+function applyTheme(){const r=document.documentElement;if(state.theme==="auto")r.removeAttribute("data-theme");else r.setAttribute("data-theme",state.theme);}
+
+/* DEMO-режим: статичная витрина, ничего не пишет */
+let demo=false,realState=null;
+const noDemo=()=>{if(demo){toast("Демо-режим: изменения выключены. Выйди из демо, чтобы записывать.");return true;}return false;};
+function buildDemo(){
+  let seed=20260706;const rnd=()=>((seed=(seed*1103515245+12345)&0x7fffffff)/0x7fffffff);
+  const today=dayStart(now()),ent=[];
+  const mk=(type,ts0,hh,amount,spend)=>({id:"demo_"+type+ts0+hh,type,amount,ts:ts0+hh*36e5,spend,trig:[],note:""});
+  for(let d=60;d>=7;d--){
+    const ts0=today-d*864e5,fade=(d-7)/53; // плавный тренд вниз к «чистой неделе»
+    if(rnd()<.30*fade+.05)ent.push(mk("alcohol",ts0,19,1+Math.floor(rnd()*3),300+Math.floor(rnd()*4)*100));
+    if(rnd()<.18*fade+.03)ent.push(mk("hookah",ts0,21,1,rnd()<.5?0:600));
+    if(rnd()<.80*fade+.06)ent.push(mk("vape",ts0,13+Math.floor(rnd()*8),1+Math.floor(rnd()*3),0));
+  }
+  ent.push(mk("vape",today-7*864e5,18,2,0));      // якорь: чистота ровно 7 дней
+  ent.push(mk("alcohol",today-8*864e5,20,1,400));
+  ent.push(mk("hookah",today-9*864e5,21,1,600));
+  return{entries:ent,limits:{alcohol:1,hookah:1,vape:2},prices:{},baseline:600,waves:27,
+    theme:state.theme,onbSeen:true,frzUsedAt:now()-5*864e5};
+}
+function toggleDemo(){
+  if(!demo){realState=state;state=buildDemo();demo=true;
+    $("#demoBadge").classList.add("on");$("#demoBtn").textContent="Выйти из демо-режима";
+    render();toast("Демо: пример данных, ничего не сохраняется");}
+  else{state=realState;demo=false;
+    $("#demoBadge").classList.remove("on");$("#demoBtn").textContent="Демо-режим: показать пример данных";
+    render();toast("Вернулся к твоим данным");}
+  window.scrollTo(0,0);
+}
+$("#demoBtn").onclick=toggleDemo;$("#demoBadge").onclick=toggleDemo;
+
+/* EXPORT / IMPORT */
+$("#expBtn").onclick=()=>{if(noDemo())return;const blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="unchainy-backup-"+new Date().toISOString().slice(0,10)+".json";document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);toast("Бэкап скачан");};
+$("#impBtn").onclick=()=>{if(noDemo())return;$("#impFile").click();};//$("#impFile").click();
+$("#impFile").onchange=e=>{const f=e.target.files[0];if(!f)return;const rd=new FileReader();rd.onload=async()=>{try{const d=JSON.parse(rd.result);if(!d||!Array.isArray(d.entries))throw 0;if(await askConfirm("Заменить текущие данные импортированными?","Заменить")){state=Object.assign({entries:[],limits:{alcohol:1,hookah:1,vape:2},prices:{},baseline:0,waves:0,theme:"auto",onbSeen:true,frzUsedAt:0},d);await save();applyTheme();render();$("#setScrim").classList.remove("on");toast("Данные импортированы");}}catch(x){toast("Не похоже на бэкап UnChainy");}};rd.readAsText(f);e.target.value="";};
+
+/* HISTORY MODE (calendar / bars) */
+$$("#histMode button").forEach(b=>b.onclick=()=>{$$("#histMode button").forEach(x=>x.classList.remove("on"));b.classList.add("on");histMode=b.dataset.hm;
+  $("#histCal").style.display=histMode==="cal"?"":"none";$("#histBars").style.display=histMode==="bars"?"":"none";
+  if(histMode==="cal")renderCal();else renderBars();});
+
+/* TABS */
+const VIEWS={home:"v-home",stats:"v-stats",health:"v-health",know:"v-know"};
+$$(".tabbar button").forEach(b=>b.onclick=()=>{$$(".tabbar button").forEach(x=>x.classList.remove("on"));b.classList.add("on");$$(".view").forEach(v=>v.classList.remove("on"));$("#"+VIEWS[b.dataset.tab]).classList.add("on");window.scrollTo(0,0);});
+
+$$("#rangeSeg button").forEach(b=>b.onclick=()=>{$$("#rangeSeg button").forEach(x=>x.classList.remove("on"));b.classList.add("on");range=b.dataset.range;renderBars();});
+$$("#healthSeg button").forEach(b=>b.onclick=()=>{$$("#healthSeg button").forEach(x=>x.classList.remove("on"));b.classList.add("on");hTab=b.dataset.h;renderHealth();});
+$("#calPrev").onclick=()=>{calCursor.setMonth(calCursor.getMonth()-1);renderCal();};
+$("#calNext").onclick=()=>{calCursor.setMonth(calCursor.getMonth()+1);renderCal();};
+
+$$(".sheet-x").forEach(x=>x.onclick=()=>x.closest(".scrim").classList.remove("on"));
+$$(".scrim").forEach(s=>s.addEventListener("click",e=>{if(e.target===s){if(s.id==="surfScrim")closeSurf();else s.classList.remove("on");}}));
+
+/* INFO-подсказки при тапе по блокам (#10) */
+document.addEventListener("click",e=>{
+  if(e.target.closest("button,input,textarea,a,.chip,.daycell,.mini,.stepper,.seg,.themeseg,.typeseg,.katbar,.tabbar,.arrow,.closeb,.sheet-x,.addtype,.bigbtn,.sosbig"))return;
+  const t=e.target.closest("[data-tip]");if(t)info(t.getAttribute("data-tip"));
+});
+
+/* ONBOARDING */
+const onbTrack=$("#onbTrack"),onbDotsEls=$$("#onbDots i"),onbNextBtn=$("#onbNext");
+function onbIndexNow(){return Math.round(onbTrack.scrollLeft/onbTrack.clientWidth);}
+function setOnbIndex(i){onbDotsEls.forEach((d,idx)=>d.classList.toggle("on",idx===i));onbNextBtn.textContent=i>=onbDotsEls.length-1?"Начать":"Далее";}
+function openOnboarding(){$("#onbOverlay").classList.add("on");onbTrack.scrollLeft=0;setOnbIndex(0);}
+function closeOnboarding(){$("#onbOverlay").classList.remove("on");if(!state.onbSeen){state.onbSeen=true;save();}}
+let onbScrollT;
+onbTrack.addEventListener("scroll",()=>{clearTimeout(onbScrollT);onbScrollT=setTimeout(()=>setOnbIndex(onbIndexNow()),60);},{passive:true});
+onbNextBtn.onclick=()=>{const i=onbIndexNow();if(i<onbDotsEls.length-1)onbTrack.scrollTo({left:(i+1)*onbTrack.clientWidth,behavior:"smooth"});else closeOnboarding();};
+$("#onbSkip").onclick=closeOnboarding;
+$("#onbReplay").onclick=openOnboarding;
+
+let tt;
+function toast(m,ms){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),ms||2400);}
+function info(m){toast(m,4200);}
+
+(async()=>{await load();applyTheme();renderKat();renderKnow();render();if(!state.onbSeen)openOnboarding();setInterval(()=>{renderStats();renderHealth();},60000);})();
+</script>
+</body>
+</html>
